@@ -1,4 +1,7 @@
 {
   "title": "METRO GROUP - Palatial Lifestyle",
-  "description": "Metro Group - Palatial Lifestyle Real Estate"
+  "description": "Metro Group - Palatial Lifestyle Real Estate",
+  "icons": {
+    "icon": "/metrogrplogo.png"
+  }
 }
